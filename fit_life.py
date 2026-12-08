@@ -14,30 +14,27 @@ user_name = input("Как тебя зовут? ")
 while True:
     try:
         user_age = int(input("Сколько тебе лет? (Например: 25) "))
-        if not (1 <= user_age <= 120):
-            print("Возраст не в диапазоне от 1 до 120. Попробуй еще раз.")
-            continue
-        break
+        if (1 <= user_age <= 120):
+            break
+        print("Возраст не в диапазоне от 1 до 120. Попробуй еще раз.")
     except ValueError:
         print("Ошибка: возраст должен быть числом (например: 25).")
 
 while True:
     try:
         user_weight = float(input("Какой твой вес(в кг)? (Например: 60) "))
-        if not (10 <= user_weight <= 300):
-            print("Вес не в диапазоне от 10 до 300. Попробуй еще раз.")
-            continue
-        break
+        if (10 <= user_weight <= 300):
+            break
+        print("Вес не в диапазоне от 10 до 300. Попробуй еще раз.")
     except ValueError:
         print("Ошибка: вес должен быть числом (например: 60).")
 
 while True:
     try:
         user_height = float(input("Какой твой рост? (Например: 1.75) "))
-        if not (0.5 <= user_height <= 2.5):
-            print("Рост не в диапазоне от 0.5 до 2.5. Попробуй еще раз.")
-            continue
-        break
+        if (0.5 <= user_height <= 2.5):
+            break
+        print("Рост не в диапазоне от 0.5 до 2.5. Попробуй еще раз.")
     except ValueError:
         print("Ошибка: рост должен быть числом (например: 1.75).")
 
